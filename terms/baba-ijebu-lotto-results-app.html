@@ -61,6 +61,18 @@
     text-decoration: none;
   }
 
+  .site-header .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .site-header nav a {
+    color: var(--link);
+    font-weight: 400;
+  }
+
   main {
     padding-top: 40px;
     padding-bottom: 56px;
@@ -124,6 +136,7 @@
   @media (max-width: 480px) {
     main { padding-top: 28px; }
     h1 { font-size: 1.6rem; }
+    .site-header .inner { align-items: flex-start; flex-direction: column; }
   }
   </style>
   <!-- Google Tag Manager -->
@@ -139,7 +152,10 @@
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <header class="site-header">
-    <div class="inner"><a href="https://visuallottoboard.com/">Visual Lotto Board</a></div>
+    <div class="inner">
+      <a href="https://visuallottoboard.com/">Visual Lotto Board</a>
+      <nav aria-label="Legal"><a href="/terms/">All terms</a></nav>
+    </div>
   </header>
 
   <main>

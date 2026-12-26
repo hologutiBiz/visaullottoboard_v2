@@ -392,10 +392,10 @@ margin-top: 10px;
    cursor: pointer;
 }
 
-.basic-plan-card {
+.free-plan-card {
    background-color: #a52a2a;
 }
-.basic-plan-card .sub-btn {
+.free-plan-card .sub-btn {
    color: #a52a2a;
 }
 
